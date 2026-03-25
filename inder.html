@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sushma Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">Sushma</h2>
+  <ul>
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <img src="susu2003.jpg" class="profile">
+  <h1>Hi, I'm <span class="gradient">Sushma Boya</span> 👋</h1>
+  <p id="typing"></p>
+
+  <div class="buttons">
+    <a href="resume.pdf" class="btn">Download CV</a>
+    <a href="#projects" class="btn outline">View Projects</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="hidden">
+  <h2 class="title">About Me</h2>
+
+  <div class="about-box">
+    <p>
+      I am a Computer Science student with a strong interest in building real-world applications. 
+      I enjoy working on projects that solve practical problems and improve user experience.
+    </p>
+
+    <p>
+      I have experience in technologies like <b>Python, HTML, CSS, and JavaScript</b>, and I have also worked 
+      on AI-based projects using tools like <b>OpenAI API</b> and <b>LangChain</b>. I am always eager to learn 
+      new skills and explore modern technologies.
+    </p>
+
+    <p>
+      I focus on writing clean code and creating simple, user-friendly interfaces. 
+      My goal is to grow as a software developer and work with a top company like <b>Deloitte</b>.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="hidden">
+  <h2 class="title">Technical Skills</h2>
+
+  <div class="skills-grid layout-skills">
+    <div class="skill-card">
+      <h3>Languages</h3>
+      <div class="skills-list">
+        <div class="skill-chip"><i class="fa-brands fa-java" style="color: #f89820;"></i> Java</div>
+        <div class="skill-chip"><i class="fa-brands fa-python" style="color: #3776ab;"></i> Python</div>
+        <div class="skill-chip"><i class="fa-solid fa-code" style="color: #00599c;"></i> C++</div>
+        <div class="skill-chip"><i class="fa-brands fa-html5" style="color: #e34f26;"></i> HTML</div>
+        <div class="skill-chip"><i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i> CSS</div>
+      </div>
+    </div>
+
+    <div class="skill-card card-highlight">
+      <h3>Cloud / DevOps</h3>
+      <div class="skills-list">
+        <div class="skill-chip wide-chip">
+          <div class="chip-header"><i class="fa-brands fa-aws" style="color: #ff9900;"></i> AWS</div>
+          <div class="chip-sub">EC2, S3, IAM, VPC, RDS, CloudFront, CloudWatch, Lambda</div>
+        </div>
+        <div class="skill-chip"><i class="fa-brands fa-docker" style="color: #0db7ed;"></i> Docker</div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>Databases</h3>
+      <div class="skills-list">
+        <div class="skill-chip"><i class="fa-solid fa-database" style="color: #00758f;"></i> MySQL</div>
+        <div class="skill-chip"><i class="fa-solid fa-leaf" style="color: #47a248;"></i> MongoDB</div>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>Tools / Platforms</h3>
+      <div class="skills-list">
+        <div class="skill-chip"><i class="fa-brands fa-git-alt" style="color: #f34f29;"></i> Git</div>
+        <div class="skill-chip"><i class="fa-brands fa-github" style="color: #ffffff;"></i> GitHub</div>
+        <div class="skill-chip"><i class="fa-brands fa-linux" style="color: #fcc624;"></i> Linux</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="experience" class="hidden">
+  
+  <h2 class="title">💼 Internship Experience</h2>
+
+  <div class="exp-card">
+
+    <p class="internship-label">INTERNSHIP</p>
+
+    <h3>AI/ML Intern | Infosys Springboard</h3>
+
+    <p class="duration">Sept 2025 – Nov 2025</p>
+
+    <div class="tags">
+      <span>Python</span>
+      <span>Streamlit</span>
+      <span>LLM</span>
+      <span>JWT</span>
+      <span>SQLite</span>
+      <span>NLP</span>
+    </div>
+
+    <ul>
+      <li>Built an Audio Book Generator that converts text into speech using AI-based text-to-speech techniques.</li>
+      <li>Developed a simple interface to input text and generate audio output in real-time.</li>
+      <li>Implemented user authentication and session management using Streamlit, JWT, SQLite, and bcrypt.</li>
+      <li>Added NLP-based text processing and readability improvements.</li>
+      <li>Collaborated with a team to design and develop the complete application.</li>
+    </ul>
+
+  </div>
+
+</section>
+
+
+
+<!-- PROJECTS -->
+<section id="projects" class="hidden">
+  <h2 class="title">Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="project-card">
+      <img src="images/ai-agent.png">
+      <div class="project-content">
+        <h3>AI Agent Project</h3>
+        <p>
+Built an AI-powered assistant using Python, OpenAI API, and LangChain with a Streamlit interface to generate context-aware responses and simulate real-time intelligent conversations.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/resume-builder.png">
+      <div class="project-content">
+        <h3>Resume Builder</h3>
+        <p>Built a full-stack application with React, Node.js, and MongoDB that generates resumes with live preview. Implemented Docker-based containerization and GitHub Actions CI pipeline to demonstrate real-world DevOps workflow.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="hidden">
+  <h2 class="title">Certifications</h2>
+
+  <div class="cert-container">
+
+    <a href="certificates/aws.jpg" target="_blank" class="cert-card">
+      <img src="certificates/aws.jpg">
+      <h3>AWS Cloud Practitioner</h3>
+      <p>AWS • 2025</p>
+    </a>
+
+    <a href="certificates/google.jpg" target="_blank" class="cert-card">
+      <img src="certificates/google.jpg">
+      <h3>Computer Networking</h3>
+      <p>Google • 2024</p>
+    </a>
+
+    <a href="certificates/IBM.jpg" target="_blank" class="cert-card">
+      <img src="certificates/IBM.jpg">
+      <h3>Hardware & OS</h3>
+      <p>IBM • 2024</p>
+    </a>
+
+    <a href="certificates/udemy.jpg" target="_blank" class="cert-card">
+      <img src="certificates/udemy.jpg">
+      <h3>ChatGPT AI Essentials</h3>
+      <p>Udemy • 2025</p>
+    </a>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="hidden">
+  <h2 class="title">🎓 Education</h2>
+
+  <div class="exp-card edu-container">
+    
+    <div class="edu-item">
+      <p class="edu-label">B.Tech</p>
+      <h3>Lovely Professional University</h3>
+      <p class="duration">Aug 2023 – Present | Phagwara, Punjab</p>
+      <p class="edu-desc">Bachelor of Technology in Computer Science and Engineering <br> <strong style="color: #7c3aed;">CGPA:</strong> 6.0</p>
+    </div>
+
+    <div class="edu-item">
+      <p class="edu-label">Intermediate</p>
+      <h3>Sri Chaitanya Junior College</h3>
+      <p class="duration">Mar 2021 – May 2023 | Hyderabad, Telangana</p>
+      <p class="edu-desc">PCM <br> <strong style="color: #7c3aed;">Percentage:</strong> 88.7%</p>
+    </div>
+
+    <div class="edu-item last-item">
+      <p class="edu-label">Matriculation</p>
+      <h3>Sri Sai Ram High School</h3>
+      <p class="duration">Mar 2020 – May 2021 | Hyderabad, Telangana</p>
+      <p class="edu-desc"><strong style="color: #7c3aed;">Percentage:</strong> 95%</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="hidden">
+  <h2 class="title">📬 Contact Me</h2>
+
+  <div class="contact-wrapper">
+    <!-- Left: Info Cards -->
+    <div class="contact-left">
+      <div class="contact-card">
+        <div class="c-icon" style="background: rgba(59, 130, 246, 0.15); color: #3b82f6;">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+        <div class="c-info">
+          <h3>Email Me</h3>
+          <p>sushmaboya11@gmail.com</p>
+          <span>Click to send email or copy manually</span>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="c-icon" style="background: rgba(244, 63, 94, 0.15); color: #f43f5e;">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <div class="c-info">
+          <h3>Call Me</h3>
+          <p>+91 7569563739</p>
+          <span>Tap to call or copy number</span>
+        </div>
+      </div>
+
+      <div class="contact-card social-box">
+        <h3>Social Profiles</h3>
+        <div class="c-socials">
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="contact-right">
+      <form class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="john@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="Project Inquiry" required>
+        </div>
+
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Hello, I'd like to talk about..." required></textarea>
+        </div>
+
+        <button type="submit" class="contact-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script src="scripts.js"></script>
+</body>
+</html>
